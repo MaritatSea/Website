@@ -1,14 +1,16 @@
 {
   "sponsors": [
     {
+      "naam": "TGM Software B.V.",
+      "logo": "/media/TGM.png"
+    },
+    {
       "naam": "ForKandle Solutions",
-      "logo": "/media/sponsors/forkandle.png",
-      "url": ""
+      "logo": "/media/sponsors/forkandle.png"
     },
     {
       "naam": "Sytsma Systems B.V.",
-      "logo": "/media/sponsors/sytsmasystems.png",
-      "url": ""
+      "logo": "/media/sponsors/sytsmasystems.png"
     }
   ]
 }
